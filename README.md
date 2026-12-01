@@ -8,7 +8,7 @@
 
 1. 2620030431 - Dhaval patel
 2. 2620090066 G laxmi naashimha
-3. 2620030412 – Harasha
+3. 2620030432 – Harsha
 
 **Supervisor's Name:** Dr. Madhavi Karumudi
 
